@@ -1,4 +1,6 @@
-This repository is a work in progress.
+## Status
+
+This work is in an early design phase.
 
 ## Wiki contents
 
