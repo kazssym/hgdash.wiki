@@ -1,0 +1,1 @@
+I want to see how each of my local Mercurial repositories is behind or ahead of remote ones at a glance.
